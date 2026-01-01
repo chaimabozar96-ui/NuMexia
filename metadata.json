@@ -1,0 +1,7 @@
+{
+  "name": "NuMexia AI - Creative Engine",
+  "description": "A high-performance AI content generation platform for text-to-image and image-to-video creation, featuring a credit-based system and a futuristic dark-mode UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
